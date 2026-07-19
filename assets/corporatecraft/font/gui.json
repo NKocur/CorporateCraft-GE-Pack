@@ -1,0 +1,19 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue001": -8
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "corporatecraft:font/ge_home.png",
+      "ascent": 13,
+      "height": 135,
+      "chars": [
+        "\ue000"
+      ]
+    }
+  ]
+}
